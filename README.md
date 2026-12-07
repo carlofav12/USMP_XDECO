@@ -89,7 +89,7 @@ Una vez iniciada, la documentación de la API estará disponible en `/swagger`.
 
 > *"Desarrollando soluciones innovadoras que transforman la experiencia de compra mediante la tecnología."*
 
-## 👨‍💻 Autores
+### 👨‍💻 Autores
 
 **Carlo Fabrizio Chavarría Rojas**<br>
 Estudiante de Ingeniería de Computación y Sistemas<br>

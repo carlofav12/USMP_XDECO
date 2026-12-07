@@ -85,6 +85,8 @@ docker run -e PORT=8080 -p 8080:8080 xdeco
 
 Una vez iniciada, la documentación de la API estará disponible en `/swagger`.
 
+---
+
 > *"Desarrollando soluciones innovadoras que transforman la experiencia de compra mediante la tecnología."*
 
 ## 👨‍💻 Autores
